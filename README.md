@@ -1,4 +1,5 @@
-# Sistem Pendukung Keputusan Rekomendasi Pekerjaan Part-Time untuk Mahasiswa Menggunakan Metode SMARTER
+# Sistem Pendukung Keputusan Rekomendasi Pekerjaan Part-Time untuk Mahasiswa Menggunakan Metode SMARTER 
+## https://upmatch.pages.dev/
 
 **Studi kasus:** Mahasiswa Program Studi Informatika, Universitas Kristen Krida Wacana (UKRIDA), Jakarta
 **Metodologi pengembangan:** CRISP-DM (Business Understanding → Data Understanding → Data Preparation → Modeling → Evaluation → Deployment)
